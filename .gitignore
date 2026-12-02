@@ -1,0 +1,28 @@
+# Security
+secrets.h
+.env
+.env.*
+!.env.example
+
+# Arduino
+build/
+*.hex
+*.bin
+*.elf
+*.log
+
+# Python AI
+__pycache__/
+venv/
+.venv/
+dataset/
+datasets/
+runs/
+
+# Dashboard
+node_modules/
+dist/
+
+# Windows
+Thumbs.db
+Desktop.ini
